@@ -1,15 +1,15 @@
 {
-  "version": "0.1.0-dev.17",
-  "notes": "Dev build 17",
-  "pub_date": "2026-12-03T16:47:25Z",
+  "version": "0.1.0-dev.18",
+  "notes": "Dev build 18",
+  "pub_date": "2026-12-03T17:27:13Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTThVbUFPSmQyQTRZK0NEV0J0UndsKzRScVJyditMSysvU0hTVHl3dU05UkZyUThObUFCbFpYanIzOUlqemI4T2J4L0JMUTg5cmVSd05YaWRweWdISlpiUjZXcTJ5UndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE2MjQ2CWZpbGU6VExFIEFwcCBEZXYuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wLWRldi4xNwpuS2MyMlVtNmZPckZNOWlheU1SYXJudUlzS2h3ZHEzMCtER2llQzhjejhZUnkrdE9WWkt3QTdTTkkwM0kyTkorZWRSREhMbldOUlhOVjQ2Z2N4K2ZEUT09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTThVbUFPSmQyQTFxaVJCUHBtbTdBREFhVm5XWFIvcEJJMTc5NGF5THFFMzh4UDRsbWJGdHRLRE9kUTk0Z2dNVkx1MEc4NXVkazFxL0JVczZaRG9URGkrb2I0RGNYQndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE4ODEyCWZpbGU6VExFIEFwcCBEZXYuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wLWRldi4xOAowM2NaTWdPeGpjQ1REbWlYWmhaazZIQXRxQmM2K3lUYlM5L2huRDNIK0ZFa2VuRWlISUtFalVZVTlQdkVwTjd3KzJNYy9lWDVjWmdWWS83V0ovTGhBZz09Cg==",
       "url": "https://github.com/simoPh83/TLE-App-Desktop/releases/download/dev/TLE.App.Dev.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTThVbUFPSmQyQTRMUHYzblF3OFpwWklkSm5HUU1yMDBEemZ1ZTR4WUNjKzc3ZDVURXVyeHVIdWVaclZwbXFHVHJIN01wTHU2b2N4S0NrQUZRNEhheTZrVUYrQ3NaaGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE2NDI1CWZpbGU6VExFIEFwcCBEZXZfMC4xLjAtZGV2LjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMC1kZXYuMTcKeVVPaGxqc0tsck5SRzVpbXpXTEE0cHcxR1pibDhCYnBoS21KdWl1SWdHcGxLTkt5REMvanB2ZWh6eUVMRWpvdFdyN3pDZWs1TWVlRmh2WG4zcnFJQmc9PQo=",
-      "url": "https://github.com/simoPh83/TLE-App-Desktop/releases/download/dev/TLE.App.Dev_0.1.0-dev.17_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTThVbUFPSmQyQS9Tek55ZGEyMTh0U0U0M1dxUDhVazZVUGs3MHhvRFdkMkdrZzhpVnk5TFIxY243MVBxREZuQkNJV0pvVVd5c2U0eVNSaHo1eDJEbFlUa2NYV1I3SndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE4NzI1CWZpbGU6VExFIEFwcCBEZXZfMC4xLjAtZGV2LjE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMC1kZXYuMTgKR0xnWVpSQjhpcjkwK2YrUjIralg0SW4rSDFyU2lTdUFTY2t2eWF5Y0FJUUt6U0VWY2w2Z3BUbDlZWEs1c2w4aWlLbHNkU2haWGMrRG15NllhZW11Q3c9PQo=",
+      "url": "https://github.com/simoPh83/TLE-App-Desktop/releases/download/dev/TLE.App.Dev_0.1.0-dev.18_x64-setup.exe"
     }
   }
 }
